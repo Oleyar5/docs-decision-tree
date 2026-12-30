@@ -1,0 +1,11 @@
+{
+  "name": "docs-decision-tree",
+  "description": "Compile explicitly marked troubleshooting HTML into a validated offline decision tree with Back, Restart, path records and reproducible local checks.",
+  "topics": [
+    "python",
+    "nstdata",
+    "data-pipeline",
+    "documentation"
+  ],
+  "language": "English"
+}

@@ -1,0 +1,55 @@
+{
+  "start": "start",
+  "nodes": {
+    "start": {
+      "id": "start",
+      "kind": "question",
+      "label": "Is the sample file present?",
+      "options": [
+        {
+          "label": "Yes",
+          "next": "preview"
+        },
+        {
+          "label": "No",
+          "next": "load"
+        }
+      ]
+    },
+    "preview": {
+      "id": "preview",
+      "kind": "question",
+      "label": "Does the preview show a grid?",
+      "options": [
+        {
+          "label": "Yes",
+          "next": "ready"
+        },
+        {
+          "label": "No",
+          "next": "log"
+        }
+      ]
+    },
+    "load": {
+      "id": "load",
+      "kind": "outcome",
+      "label": "Load the sample",
+      "result": "Load the original sample fixture, then restart the guide."
+    },
+    "ready": {
+      "id": "ready",
+      "kind": "outcome",
+      "label": "Ready to compare",
+      "result": "Continue with the local comparison example."
+    },
+    "log": {
+      "id": "log",
+      "kind": "outcome",
+      "label": "Review the preview log",
+      "result": "Inspect the fictional preview log before continuing."
+    }
+  },
+  "source_url": "https://guides.example.test/preview",
+  "source_html_sha256": "703219a326a7cd61139d0d0b16817d3de6600bc86dfe735a461a6a74a417f682"
+}

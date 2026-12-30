@@ -1,0 +1,11 @@
+{
+  "origin": "original-local-fixtures",
+  "status": "pass",
+  "summary": {
+    "nodes": 5,
+    "questions": 2,
+    "outcomes": 3,
+    "edges": 4
+  },
+  "scope": "explicit marked branches only; no inferred troubleshooting guidance"
+}

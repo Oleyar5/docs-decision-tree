@@ -1,0 +1,16 @@
+{
+  "title": "Turn Troubleshooting Guides into an Offline Decision Tree",
+  "meta_title": "Turn Troubleshooting Guides into an Offline Decision Tree",
+  "description": "Compile explicitly marked troubleshooting HTML into a validated offline decision tree with Back, Restart, path records and reproducible local checks.",
+  "keywords": [
+    "docs decision tree",
+    "Python",
+    "source provenance",
+    "offline fixtures"
+  ],
+  "slug": "docs-decision-tree",
+  "author": "repository-owner",
+  "date": "2026-12-30",
+  "status": "draft",
+  "canonical_url": "https://github.com/Arritola92/docs-decision-tree"
+}

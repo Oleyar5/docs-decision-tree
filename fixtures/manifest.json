@@ -1,0 +1,13 @@
+{
+  "origin": "original-local-fixtures",
+  "pages": [
+    {
+      "url": "https://guides.example.test/preview",
+      "html": "guide.html",
+      "task_status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false
+    }
+  ]
+}

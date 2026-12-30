@@ -1,0 +1,15 @@
+{
+  "name": "docs-decision-tree",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test:ui": "node --test --test-reporter=tap tests/ui.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1"
+  }
+}
